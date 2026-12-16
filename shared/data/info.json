@@ -1,0 +1,191 @@
+{
+  "longitude": 74.4214004,
+  "input_id": "9e8d7ebe-7581-4c94-a512-26b35406833b",
+  "link": "https://www.google.com/maps/place/NAWAB+LAW+CHAMBERS+%28Corporate+Office%29/data=!4m7!3m6!1s0x3919101166ac8e17:0xf8dd442a2a35a22c!8m2!3d31.5890657!4d74.4214004!16s%2Fg%2F11gfly_sj9!19sChIJF46sZhEQGTkRLKI1KipE3fg?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "17932564239146656300",
+  "title": "NAWAB LAW CHAMBERS (Corporate Office)",
+  "categories": [
+    "Law firm",
+    "Civil law attorney",
+    "Criminal justice attorney",
+    "Family law attorney",
+    "Real estate consultant",
+    "Tax attorney",
+    "Tax consultant"
+  ],
+  "category": "Law firm",
+  "address": "NAWAB LAW CHAMBERS (Corporate Office)، 347-3B, Main G.T.Road, opp Orange line Train Islam park Station #2, Daroghawala, Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "10 AM–8 PM"
+    ],
+    "Monday": [
+      "10 AM–8 PM"
+    ],
+    "Saturday": [
+      "10 AM–8 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "10 AM–8 PM"
+    ],
+    "Tuesday": [
+      "10 AM–8 PM"
+    ],
+    "Wednesday": [
+      "10 AM–8 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 322 9482042",
+  "plus_code": "HCQC+JH Lahore, Pakistan",
+  "review_count": 6,
+  "review_rating": 4.8,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 5
+  },
+  "latitude": 31.5890657,
+  "longtitude": 74.4214004,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVFeuXwJGrtrpjnWr7DyXRNCGl-saLSaJ2JxOhRz1dpPapjx91p4NV8zN_qz9g20jYghFhPym8hQcp4bKNLh0LGr2F2_A0IpGpHQ6yZ2GdTGRxO4jjS_kaN8B0F0TglAM35zQ2=w426-h240-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x3919101166ac8e17:0xf8dd442a2a35a22c",
+  "street_view_url": "",
+  "place_id": "ChIJF46sZhEQGTkRLKI1KipE3fg",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "106559622318893541355",
+    "name": "NAWAB LAW CHAMBERS (Corporate Office) (Owner)",
+    "link": "https://www.google.com/maps/contrib/106559622318893541355"
+  },
+  "complete_address": {
+    "borough": "Daroghawala",
+    "street": "347-3B, Main G.T.Road, opp Orange line Train Islam park Station #2",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Rai Muhammad Altaf",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVqH9GvXQ4Uqz_RI79kz5y23ao2JrjnmfJUeMECnhJUKwW__Ony1w=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "People having Professional approch with sincere advises and absolute grip on litigation handling",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMwd3J5em1nRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102901066167279178011/reviews?hl=en-US",
+      "posted_at_unix_micros": 1568910451614268,
+      "updated_at_unix_micros": 1568910451614268,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "People having Professional approch with sincere advises and absolute grip on litigation handling",
+      "text_translated": "",
+      "published_at": "2019-09-19T16:27:31.614268Z"
+    },
+    {
+      "Name": "Ayyan ur Rehman Mian",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVFq8kI5QgpnY0OuPRdlZGIOfHJrDIb37VaTXFo-QzvLEXkydRw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Good",
+      "Images": null,
+      "When": "4 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkVVNtNDBUV2h3Tmprek1YZHlPRTkxZEZKbmFrRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101030405437363399348/reviews?hl=en-US",
+      "posted_at_unix_micros": 1786077541174886,
+      "updated_at_unix_micros": 1786077541174886,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Good",
+      "text_translated": "",
+      "published_at": "2026-08-07T04:39:01.174886Z"
+    },
+    {
+      "Name": "Mian Usman",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJoTDO8z23LoImSf2YJI9Yjp_Eb5YgVteDjAr_VYqNiZH4vdA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Grand palace",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURNcUktRENBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104285194148672627438/reviews?hl=en-US",
+      "posted_at_unix_micros": 1576392641278514,
+      "updated_at_unix_micros": 1576392641278514,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Grand palace",
+      "text_translated": "",
+      "published_at": "2019-12-15T06:50:41.278514Z"
+    },
+    {
+      "Name": "Ayyan Ur Rehman Mian",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXlHIpLi1DIh5ivGC5B_zDXyXHSplqDzwp-pDbKHipV9ZtFV7I=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "11 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OaFFrNVFYM1ZXYmsxTWFubE9jR1UzT0VWS1owRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113806392446667116259/reviews?hl=en-US",
+      "posted_at_unix_micros": 1765374986206902,
+      "updated_at_unix_micros": 1765374986206902,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2025-12-10T13:56:26.206902Z"
+    },
+    {
+      "Name": "Mudassar Afzal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW4lSdpUp1udQjNwsfYZio0Mwz7sus_n8xdNyK9_aImOE6Wya1y1A=s120-c-rp-mo-ba12-br100",
+      "Rating": 4,
+      "Description": "",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN5NGR1WGFBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/115711567945377894499/reviews?hl=en-US",
+      "posted_at_unix_micros": 1612285904087566,
+      "updated_at_unix_micros": 1612285904087566,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2021-02-02T17:11:44.087566Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
